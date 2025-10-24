@@ -1,0 +1,385 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.material-icons {
+    font-size: 24px;
+    vertical-align: middle;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.roboto {
+    font-family: "Roboto", sans-serif;
+    font-style: normal;
+}
+
+.roboto-light {
+    font-weight: 300;
+}
+
+.roboto-regular {
+    font-weight: 400;
+}
+
+.roboto-medium {
+    font-weight: 500;
+}
+
+.roboto-bold {
+    font-weight: 700;
+}
+
+body {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    background-color: lightgray;
+    overflow: hidden;
+}
+
+.page {
+    overflow-y: scroll;
+    height: 100vh;
+}
+
+aside {
+    padding: 20px 10px;
+    height: 100vh;
+    background-image: url(images/sidebar-1.jpg);
+    background-blend-mode: color;
+    background-color: rgba(0, 0, 0, 0.692);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    overflow-y: hidden;
+}
+
+aside article {
+    cursor: var(--cursor);
+}
+
+.logo {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 10px;
+    padding: 10px 20px;
+    padding-block: 1em;
+}
+
+.card {
+    margin: 20px 20px 10px 20px;
+    padding: 10px 10px;
+    position: relative;
+    background-color: white;
+    border-radius: 7px;
+}
+
+.cardtitle {
+    padding: 10px 10px 10px 70px;
+}
+
+.carditems {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    padding: 10px 10px;
+}
+
+.cardtext {
+    display: flex;
+    justify-content: space-between;
+}
+
+.cardbutton {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    top: -15px;
+    left: 10px;
+    color: white;
+}
+
+
+header .material-icons {
+    cursor: var(--cursor);
+}
+.dash{
+    font-weight: bolder;
+}
+.Menu {
+    display: none;
+}
+
+.input {
+    border-style: none;
+    border-bottom: 2px solid gray;
+    background-color: lightgray;
+    outline: none;
+}
+
+input:focus {
+    border-bottom: 2px solid rgb(170, 14, 131);
+}
+
+.notifficationBell {
+    position: relative;
+}
+
+.headerList {
+    width: 260px;
+    position: absolute;
+    top: -10px;
+    left: -280px;
+    display: none;
+    z-index: 1;
+}
+
+.headerList p {
+    padding: 15px;
+    cursor: var(--cursor);
+}
+
+.notifficationBell:hover .headerList {
+    display: block;
+}
+
+.headerList p:hover {
+    background-color: orangered;
+}
+
+.notiffication {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    top: -3px;
+    right: -3px;
+    color: white;
+    padding: 1px;
+}
+
+.map {
+    width: 100%;
+    height: 100%;
+}
+
+.middle-Cards {
+    width: 100%;
+    display: grid;
+    grid-row: 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
+    padding-block: 2em;
+}
+
+.middle-Cards-Content {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.Listning {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.fontsize {
+    font-size: 20px;
+}
+
+.bgRed {
+    background-color: rgb(245, 35, 70);
+}
+
+.bgBlue {
+    background-color: rgb(103, 182, 255);
+}
+
+.bggreen {
+    background-color: rgb(68, 153, 68);
+}
+
+.bgYellow {
+    background-color: rgb(204, 194, 51);
+}
+
+.colorgray {
+    color: gray;
+}
+
+.paddingright {
+    padding: 5px 5px 5px 405px;
+}
+
+.margintop60 {
+    margin-top: 60px;
+}
+
+.padding10 {
+    padding: 20px;
+}
+
+.dflex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 15px;
+    border-radius: 0.3em;
+}
+.manage{
+    margin-left: 26px;
+}
+
+.gap15 {
+    display: flex;
+    gap: 30px;
+    padding: 5px;
+    color: rgb(79, 76, 76);
+}
+
+.borderradius50 {
+    border-radius: 50%;
+}
+
+.active {
+    background-color: rgb(255, 0, 64);
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 80px;
+    align-items: center;
+    padding: 15px 15px;
+    border-radius: 0.2em;
+    margin: 10px 0px;
+}
+
+.Listing {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    padding: 15px 5px;
+}
+
+.list:hover:not(.logo, .active) {
+    background-color: rgba(128, 128, 128, 0.589);
+}
+
+.divFlexcenter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+
+.img {
+    width: 25px;
+
+    height: 25px;
+    
+    position: relative;
+}
+
+.textaligncenter {
+    text-align: center;
+}
+
+.button {
+    background-color: white;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: none;
+    transition: box-shadow ease .5s;
+    cursor: var(--cursor);
+}
+
+.button:hover {
+    box-shadow: 0 0px 30px 0 rgba(0, 0, 0, 0.5);
+}
+
+.img123{
+    z-index: 1;
+}
+
+.hotelimg {
+    width: 100%;
+    border-radius: 7px;
+    transform: translateY(-20px);
+    transition: transform 0.25s ease-in 0.2s;
+    z-index:2;
+    position: relative;
+    
+}
+
+.hotelimg:hover {
+    transform: translateY(-46px);
+    cursor: pointer;
+}
+
+.hotelicons {
+    cursor: pointer;
+    position: relative;
+    bottom: 52px;
+    left: 35%;
+    
+    
+}
+.coloricon{
+       color: darkgrey ;
+       
+}
+.coloricon1{
+     color:green ;
+}
+.coloricon2{
+    color:red ;
+}
+
+.bottomCardContainer:hover .hotelCardicons {
+    display: flex;
+}
+
+.bottomCardContainer {
+    position: relative;
+}
+
+
+:root {
+    --cursor: pointer;
+}
+
+@media(max-width:1000px) {
+    aside {
+        display: none;
+    }
+
+    .Listing {
+        grid-template-columns: 1fr;
+    }
+
+    .carditems {
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr;
+    }
+
+    .Menu {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .headerContent {
+        display: none;
+    }
+}
+
+@media(max-width:500px) {
+    .middle-Cards {
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr;
+    }
+}
